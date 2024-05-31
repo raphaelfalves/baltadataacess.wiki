@@ -52,4 +52,4 @@ Uma forma mais fácil de gerenciar a instância de conexão com o banco de dados
         }
     }
 
-Depois da conexão criada precisamos abrir a conexão, após abrir, criamos uma instância de SqlCommand que é o comando que queremos executar, ExecuteReader gera a inatância de SqlReader que são os dados do banco. Só tem como ler os reader pra frente então tem que ser feito com o while, e para acessar é só fazer reader.Get{tipo da coluna na tabela}
+Depois da conexão criada precisamos abrir a conexão, após abrir, criamos uma instância de SqlCommand que é o comando que queremos executar, ExecuteReader gera a inatância de SqlReader que são os dados do banco o reader tem várias linhas e cada linha tem uma coluna. Só tem como ler os reader pra frente então tem que ser feito com o while, e para acessar é só fazer reader.Get{tipo da coluna na tabela}
