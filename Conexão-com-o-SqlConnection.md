@@ -31,6 +31,8 @@ caso você queira destruir a classe de conexão, se destruir tem que fazer uma n
 
 Uma forma mais fácil de gerenciar a instância de conexão com o banco de dados é usando o `using` 
 
+# Exemplo de consulta
+
 using (var connection = new SqlConnection(connectionstring)){
     Console.WriteLine("conectado");
     connection.Open();
