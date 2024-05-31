@@ -31,8 +31,7 @@ caso você queira destruir a classe de conexão, se destruir tem que fazer uma n
 
 Uma forma mais fácil de gerenciar a instância de conexão com o banco de dados é usando o `using` 
 
-`using (var connection = new SqlConnection(connectionstring))
-{
+using (var connection = new SqlConnection(connectionstring)){
     Console.WriteLine("conectado");
     connection.Open();
     Console.WriteLine("aberto");
@@ -49,7 +48,6 @@ Uma forma mais fácil de gerenciar a instância de conexão com o banco de dados
             Console.WriteLine($"{reader.GetGuid(0)} - {reader.GetString(1)}");
         }
     }
-
-}`
+}
 
 Depois da conexão criada precisamos abrir a conexão, após abrir, criamos uma instância de SqlCommand que é o comando que queremos executar, ExecuteReader gera a inatância de SqlReader que são os dados do banco. Só tem como ler os reader pra frente então tem que ser feito com o while, e para acessar é só fazer reader.Get{tipo da coluna na tabela}
